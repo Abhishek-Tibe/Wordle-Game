@@ -1,4 +1,4 @@
-// ===== Random Word Setup =====
+// Random Word Setup
 const WORDS = [
 	"apple",
 	"grape",
@@ -71,12 +71,12 @@ const WORDS = [
 ];
 let WORD = "";
 
-// ===== Pick Random Word =====
+// To  Pick Random Word
 function pickRandomWord() {
 	WORD = WORDS[Math.floor(Math.random() * WORDS.length)];
 }
 
-// ===== Color Tiles =====
+// Set Color Tiles
 function colorTile() {
 	const tiles = board.children[row].children;
 	let temp = WORD.split("");
@@ -95,7 +95,7 @@ function colorTile() {
 	}
 }
 
-// ===== Restart Game =====
+// To  Restart Game 
 function restartGame() {
 	for (let r = 0; r < 6; r++) {
 		const tiles = board.children[r].children;
@@ -110,7 +110,7 @@ function restartGame() {
 	pickRandomWord();
 }
 
-// ===== Submit Guess =====
+//  Submit Guess
 function submitGuess() {
 	if (col < 5) return;
 	colorTile();
@@ -133,5 +133,5 @@ function submitGuess() {
 	guess = ["", "", "", "", ""];
 }
 
-// ===== Initialize Word =====
+//  Initialize random  Word from array
 pickRandomWord();
